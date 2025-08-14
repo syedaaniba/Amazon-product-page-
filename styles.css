@@ -1,0 +1,60 @@
+.product {
+    display: flex;
+    font-size: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    gap: 20px; /* small spacing between image & info */
+}
+
+#btn {
+    background-color: yellow;
+    color: black;
+    padding: 12px 20px;    
+    margin: 20px 0;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+
+    font-size: 16px;        
+    font-weight: bold;      
+    font-family: inherit;   
+    text-align: center;    
+}
+
+
+#seller {
+    background-color: orange;
+    color: white;
+    border: none;
+    display: inline-block; /* keeps size tight to text */
+    padding: 5px 10px;
+    text-align: center;
+    border-radius: 3px;
+    margin-top: 5px;
+}
+
+#price {
+    color: maroon;
+}
+
+#rates {
+    color: grey;
+    font-size: 20px;
+}
+
+#pro {
+    font-size: 30px;
+}
+
+.bold {
+    font-weight: bold;
+}
+
+.image img {
+    width: 500px;
+    height: auto;
+    border-radius: 5px;
+}
+#colour {
+    color: #ff9900;
+    font-size: 30px;
+}
